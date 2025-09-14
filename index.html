@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>SİGORTA KOMBAT ARENA '25</title>
+<!-- Yeni Retro Fontlar -->
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Russo+One&family=Roboto:wght@400;700;900&display=swap" rel="stylesheet">
+<!-- İkonlar için Font Awesome -->
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css"/>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="scanline-overlay"></div> <!-- CRT EKRAN EFEKTİ İÇİN -->
+
+<header class="site-header">
+<h1 class="logo">SİGORTA KOMBAT</h1>
+<p class="subtitle">'25 ARENA ŞAMPİYONASI</p>
+</header>
+
+<main class="container">
+<!-- Maçlar ve Haftalık Özet Bölümü -->
+<section class="main-content">
+<div class="hafta-navigasyon">
+<button id="onceki-hafta-btn" title="Önceki Hafta"> &lt; </button>
+<h2 id="hafta-baslik">HAFTA 1</h2>
+<button id="sonraki-hafta-btn" title="Sonraki Hafta"> &gt; </button>
+</div>
+<div id="match-container" class="match-container">
+<!-- Maç kartları JavaScript ile buraya gelecek -->
+</div>
+</section>
+
+<!-- Haftalık Özet Bölümü -->
+<section id="weekly-summary-widget" class="summary-section">
+<h3 class="section-title">HAFTANIN ÖNE ÇIKANLARI</h3>
+<div id="weekly-summary-content" class="summary-content">
+<!-- Haftalık özet buraya gelecek -->
+</div>
+</section>
+<!-- YENİ LİDERLİK TABLOSU BÖLÜMÜ -->
+<section class="leaderboard-section">
+<h3 class="section-title">LİDER TABLOSU</h3>
+<div id="leaderboard-container" class="leaderboard-container">
+<!-- Liderlik kartları JavaScript ile buraya gelecek -->
+</div>
+</section>
+</main>
+<!-- "FATALITY!" Modalı -->
+<div id="result-modal" class="result-modal">
+<div class="result-content">
+<h2 id="result-winner-name"></h2>
+<p id="result-type"></p>
+</div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
